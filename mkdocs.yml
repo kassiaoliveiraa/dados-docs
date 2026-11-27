@@ -105,7 +105,6 @@ nav:
           - "005 · Score em níveis": decisoes/005-score-em-niveis.md
           - "006 · Portal com login": decisoes/006-portal-com-login.md
           - "007 · Painel de saúde das cargas": decisoes/007-painel-saude-das-cargas.md
-          - "008 · Sem Airflow por enquanto": decisoes/008-sem-airflow.md
       - Runbook: runbook.md
       - Glossário: glossario.md
       - Modelos:

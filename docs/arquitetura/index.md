@@ -92,7 +92,7 @@ flowchart LR
 |---|---|---|
 | Fontes | Sistema jurídico, sistema de cobrança, planilhas, MySQL atual, documentos | Origem dos dados do escritório |
 | Ingestão | Python em Docker (VM no GCP) | Um módulo por fonte, cada um como tarefa independente |
-| Orquestração | cron + `run_pipeline.py` | Ordem das etapas, retentativas, registro e alerta. Sem Airflow por enquanto ([decisão 008](../decisoes/008-sem-airflow.md)) |
+| Orquestração | cron + `run_pipeline.py` | Ordem das etapas, retentativas, registro e alerta. |
 | Documentos | pdfplumber, python-docx, Tesseract OCR | Texto e campos de PDFs e DOCX, processados dentro da VM |
 | Armazenamento cru | Cloud Storage (São Paulo) | Por fonte, entidade e data, sem sobrescrever |
 | Data warehouse | BigQuery (São Paulo) | Camadas bronze, silver e gold |
