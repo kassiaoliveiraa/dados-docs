@@ -55,15 +55,75 @@ Cada branch nasce da `main`, vive pouco (de horas a poucos dias) e volta por Pul
 | `refactor/` | Melhoria interna, sem mudar o resultado | `refactor/log-cargas` |
 | `chore/` | Manutenção: dependências, configuração | `chore/atualiza-dbt` |
 
-## Commits
+## Mensagens de commit
 
-Formato `tipo: descrição`, em português, com os mesmos tipos das branches (mais `test:` para testes). Exemplos:
+Padrão **Conventional Commits**, em português. Toda mensagem segue a mesma estrutura:
 
-| Commit | O que diz |
+```text
+tipo(escopo): descrição curta
+
+Corpo opcional: o que mudou e por quê.
+
+Rodapé opcional: referências e avisos.
+```
+
+### O que é cada parte
+
+| Parte | Obrigatória? | O que é | Exemplo |
+|---|---|---|---|
+| **tipo** | Sim | A natureza da mudança (tabela abaixo) | `feat` |
+| **(escopo)** | Não | A parte da plataforma afetada, entre parênteses | `(ingestao)` |
+| **!** | Não | Marca uma mudança que **quebra** algo existente | `feat(gold)!:` |
+| **descrição** | Sim | Resumo em uma linha, até ~72 caracteres, verbo no presente, minúscula, sem ponto final | `adiciona extração de parcelas` |
+| **corpo** | Não | Explica **o que** mudou e **por quê** (o código já mostra o como). Separado por uma linha em branco | `O sistema passou a exportar parcelas separadas dos acordos.` |
+| **rodapé** | Não | Referências (tarefa do ClickUp, PR) e avisos de quebra | `Refs: CU-123` |
+
+### Tipos
+
+| Tipo | Significa | Quando usar | Exemplo |
+|---|---|---|---|
+| `feat` | Funcionalidade nova | Nova fonte, tabela, painel, etapa da rotina | `feat(ingestao): adiciona extração de parcelas` |
+| `fix` | Correção de erro | Algo que estava errado passa a funcionar | `fix(dbt): corrige atraso negativo em fato_parcelas` |
+| `docs` | Documentação | Só texto: portal, README, comentários | `docs(paineis): documenta o painel Saúde dos dados` |
+| `refactor` | Reorganização interna | Melhora o código sem mudar o resultado | `refactor(rotina): separa etapas em etapas.py` |
+| `test` | Testes | Cria ou ajusta testes, sem mudar o código testado | `test(rotina): cobre retentativa do run_pipeline` |
+| `perf` | Desempenho | Fica mais rápido ou mais barato, mesmo resultado | `perf(dbt): particiona fato_acordos por data` |
+| `ci` | Automação | Workflows do GitHub Actions | `ci: adiciona dbt compile no pull request` |
+| `chore` | Manutenção | Dependências, configuração, arquivos de apoio | `chore: atualiza dbt-bigquery para 1.9` |
+| `revert` | Desfazer | Volta um commit anterior | `revert: desfaz "perf(dbt): particiona fato_acordos"` |
+
+### Escopos sugeridos
+
+| Escopo | Parte da plataforma |
 |---|---|
-| `feat: adiciona extração de parcelas do sistema de cobrança` | Nova funcionalidade |
-| `fix: corrige atraso negativo em fato_parcelas` | Correção |
-| `docs: documenta o painel Saúde dos dados` | Documentação |
+| `ingestao` | Extração das fontes (`ingestion/`) |
+| `rotina` | `run_pipeline`, agendamento, log de cargas, alertas |
+| `dbt` ou a camada (`silver`, `gold`) | Transformações e testes de dados |
+| a área (`recuperacao`, `gestao`…) | Quando a mudança é de uma área específica |
+| `score` | Score de recuperação |
+| `powerbi` | Arquivos `.pbip` |
+| `infra` | Google Cloud: datasets, buckets, permissões |
+| `paineis`, `arquitetura`, `seguranca` | Páginas do portal (`dados-docs`) |
+
+### Mudança que quebra algo (`!`)
+
+Quando a mudança obriga outra coisa a ser ajustada (por exemplo, um painel que usa a coluna renomeada), use `!` depois do tipo e explique no rodapé:
+
+```text
+feat(gold)!: renomeia valor para valor_acordo em fato_acordos
+
+BREAKING CHANGE: o painel Carteira de Recuperação precisa usar a
+coluna nova antes da próxima atualização.
+```
+
+### Bons e maus exemplos
+
+| ❌ Evite | ✅ Prefira | Por quê |
+|---|---|---|
+| `ajustes` | `fix(dbt): remove acordos duplicados em silver_acordos` | Diz o que mudou e onde |
+| `feat: várias coisas` | Um commit por mudança | Facilita revisar e desfazer |
+| `Fix: Corrigido o bug.` | `fix(ingestao): trata arquivo vazio do sistema de cobrança` | Tipo minúsculo, verbo no presente, sem ponto |
+| `fix: CPF 123.456.789-00 duplicado` | `fix(silver): trata devedor duplicado com mesmo hash` | **Nunca** dado real na mensagem: o histórico do Git é permanente |
 
 ## Checklist do Pull Request
 
