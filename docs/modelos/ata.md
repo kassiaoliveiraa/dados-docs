@@ -3,7 +3,7 @@
 ```markdown
 # Nome da reunião
 
-**Data:** DD/MM/AAAA · **Participantes:** (cargos/áreas)
+**Participantes:** (cargos/áreas)
 
 ## Objetivo
 
@@ -11,8 +11,8 @@
 -
 
 ## Pendências
-| Pendência | Responsável | Prazo |
-|---|---|---|
+| Pendência | Responsável |
+|---|---|
 ```
 
 !!! warning "Lembrete"

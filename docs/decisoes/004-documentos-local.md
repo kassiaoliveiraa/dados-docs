@@ -1,6 +1,6 @@
 # 004 · Processamento de documentos local
 
-**Status:** Aceita · **Data:** 12/2026
+**Status:** Aceita
 
 ## Contexto
 O escritório tem muitos PDFs e DOCX (termos de acordo, contratos de cessão) com dados sigilosos. Os dados devem permanecer no Brasil e não podem ser enviados a serviços de IA sem autorização por escrito.

@@ -7,8 +7,8 @@ hide:
 
 Tudo sobre a plataforma de dados do **Escritório Exemplo**: o que cada painel mostra, de onde vêm os números, quem vê o quê e como pedir ajuda.
 
-!!! info "Status do projeto: <span class="tag warn">Planejamento</span>"
-    Início das atividades em **07/12/2026**. As informações abaixo refletem o desenho proposto e serão atualizadas após o diagnóstico.
+!!! note
+    As informações abaixo refletem o desenho proposto e serão atualizadas conforme o projeto evolui.
 
 !!! warning "Conteúdo fictício"
     Este portal é um **modelo de teste**. Nomes, números e áreas são exemplos e não representam nenhum escritório real.
@@ -30,10 +30,6 @@ Tudo sobre a plataforma de dados do **Escritório Exemplo**: o que cada painel m
 -   :material-compass: **[Como tudo funciona?](arquitetura/index.md)**
 
     Arquitetura e fluxos
-
--   :material-calendar-month: **[O que vem por aí?](roadmap.md)**
-
-    Roadmap de 12 meses
 
 -   :material-alarm-light: **[Algo deu errado](runbook.md)**
 

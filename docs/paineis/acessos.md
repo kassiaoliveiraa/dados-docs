@@ -15,4 +15,4 @@
 - Acessos concedidos fora dos grupos padrão
 
 !!! note "Auditoria"
-    Serve também como evidência para auditorias de segurança e para a revisão trimestral da diretoria.
+    Serve também como evidência para auditorias de segurança e para a revisão periódica da diretoria.

@@ -1,6 +1,6 @@
 # 003 · Repositórios separados para código e documentação
 
-**Status:** Aceita · **Data:** 12/2026
+**Status:** Aceita
 
 ## Decisão
 | Repositório | Conteúdo | Quem acessa |

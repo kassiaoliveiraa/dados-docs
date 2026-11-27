@@ -13,4 +13,4 @@
 | Financeiro (`grp-financeiro`) | Recebimentos | Honorários | Parcial | ✅ | ❌ | ❌ |
 | Dados (`grp-dados-admin`) | Técnico | Técnico | Técnico | Técnico | Pseudonimizado | ✅ |
 
-**Revisão:** trimestral, pela diretoria, usando o painel [Acessos e usuários](../paineis/acessos.md).
+**Revisão:** periódica, pela diretoria, usando o painel [Acessos e usuários](../paineis/acessos.md).

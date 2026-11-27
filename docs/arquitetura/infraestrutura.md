@@ -1,7 +1,7 @@
 # Infraestrutura e custos
 
 !!! info "Valores aproximados"
-    Valores de referência (nov/2026) para um escritório de pequeno porte. Serão confirmados com o volume real de dados.
+    Valores de referência para um escritório de pequeno porte. Serão confirmados com o volume real de dados.
 
 | Item | Uso | Custo mensal estimado |
 |---|---|---|

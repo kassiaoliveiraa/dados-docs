@@ -1,6 +1,6 @@
 site_name: Portal de Dados
 site_author: Equipe de Dados · Escritório Exemplo
-copyright: Portal de Dados · Escritório Exemplo · Versão preliminar (planejamento), conteúdo fictício para teste
+copyright: Portal de Dados · Escritório Exemplo · Versão preliminar, conteúdo fictício para teste
 site_description: Documentação da plataforma de dados (conteúdo fictício para teste)
 docs_dir: docs
 theme:
@@ -56,7 +56,6 @@ nav:
   - Começo:
       - Início: index.md
       - Dúvidas frequentes: faq.md
-      - Roadmap 12 meses: roadmap.md
   - Arquitetura:
       - Visão geral: arquitetura/index.md
       - Camadas de dados: arquitetura/camadas.md
@@ -89,7 +88,7 @@ nav:
           - "005 · Score em níveis": decisoes/005-score-em-niveis.md
       - Reuniões:
           - reunioes/index.md
-          - "Kickoff (exemplo)": reunioes/2026-12-kickoff.md
+          - "Kickoff (exemplo)": reunioes/kickoff.md
       - Runbook: runbook.md
       - Glossário: glossario.md
       - Modelos:

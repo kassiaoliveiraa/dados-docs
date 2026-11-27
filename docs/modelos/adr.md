@@ -3,7 +3,7 @@
 ```markdown
 # NNN · Título da decisão
 
-**Status:** Proposta | Aceita | Substituída · **Data:** MM/AAAA
+**Status:** Proposta | Aceita | Substituída
 
 ## Contexto
 Qual problema ou necessidade motivou a decisão.

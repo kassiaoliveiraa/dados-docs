@@ -27,8 +27,3 @@
 | Taxa de conversão | Acordos fechados ÷ devedores contatados |
 | Quebra de acordo | Acordos com 2+ parcelas em atraso ÷ acordos ativos |
 
-## Histórico de mudanças
-
-| Data | Mudança |
-|---|---|
-| 03/2027 | Versão inicial (exemplo) |

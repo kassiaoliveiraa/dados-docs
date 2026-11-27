@@ -24,4 +24,6 @@ O código da plataforma fica no repositório `dados-plataforma`.
 
 ## Identidade visual
 
-A aparência segue o protótipo aprovado do portal: menu lateral agrupado, cards de atalho na página inicial, etiquetas de status (`<span class="tag ok|warn">`) e linha do tempo no roadmap. Os estilos ficam em `docs/stylesheets/extra.css`.
+A aparência segue o protótipo aprovado do portal: menu lateral agrupado, cards de atalho na página inicial, etiquetas (`<span class="tag ok|warn">`) e FAQ em blocos expansíveis.
+
+**Regra:** nada de prazo no portal (roadmap, datas, cronograma, status do projeto). Isso é interno. Os estilos ficam em `docs/stylesheets/extra.css`.

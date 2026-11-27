@@ -20,8 +20,4 @@
 ## Medidas principais
 | Medida | Fórmula |
 |---|---|
-
-## Histórico de mudanças
-| Data | Mudança |
-|---|---|
 ```

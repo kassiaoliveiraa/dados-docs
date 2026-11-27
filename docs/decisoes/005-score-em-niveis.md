@@ -1,6 +1,6 @@
 # 005 · Score em níveis, com autorização prévia
 
-**Status:** Proposta · **Data:** 12/2026
+**Status:** Proposta
 
 ## Contexto
 A prioridade é saber quais devedores têm mais chance de pagar. Decisões automatizadas com dados pessoais têm regras na LGPD (art. 20), e o uso de modelos com dados do escritório depende de autorização por escrito.

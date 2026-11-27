@@ -26,5 +26,5 @@ O que fazer quando algo dá errado.
 ## Suspeita de incidente de segurança
 
 1. Revogue imediatamente o acesso suspeito.
-2. Comunique a diretoria em até 24 horas.
+2. Comunique a diretoria imediatamente.
 3. Preserve os logs para investigação.

@@ -1,6 +1,6 @@
 # 001 · BigQuery na região São Paulo
 
-**Status:** Aceita · **Data:** 12/2026
+**Status:** Aceita
 
 ## Contexto
 Os dados precisam permanecer no Brasil, e os painéis do Power BI Online precisam ser atualizados automaticamente com baixo custo e pouca manutenção.

@@ -1,6 +1,6 @@
 # 002 · Python para ingestão, em vez de Apache NiFi
 
-**Status:** Aceita · **Data:** 12/2026
+**Status:** Aceita
 
 ## Contexto
 Poucas fontes, cargas diárias, uma pessoa mantendo a plataforma e orçamento enxuto.

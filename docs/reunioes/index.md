@@ -2,9 +2,9 @@
 
 Registro das decisões e pendências de cada reunião. **Sem dados sensíveis**: apenas decisões, encaminhamentos e responsáveis.
 
-| Data | Reunião | Participantes |
-|---|---|---|
-| [12/2026](2026-12-kickoff.md) | Kickoff do projeto (exemplo) | Diretoria, Equipe de Dados |
+| Reunião | Participantes |
+|---|---|
+| [Kickoff do projeto (exemplo)](kickoff.md) | Diretoria, Equipe de Dados |
 
 ## Plano de reuniões iniciais
 

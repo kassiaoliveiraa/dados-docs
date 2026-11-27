@@ -49,19 +49,6 @@
 .md-typeset .tag.ok { background: rgba(30,142,90,.15); color: var(--portal-ok); }
 .md-typeset .tag.warn { background: var(--portal-warn-soft); color: var(--portal-warn); }
 
-/* Linha do tempo do roadmap */
-.md-typeset .timeline {
-  border-left: 3px solid var(--md-accent-fg-color);
-  margin: 1em 0 1em .5em; padding-left: 1.2em;
-}
-.md-typeset .timeline .item { position: relative; margin-bottom: 1em; }
-.md-typeset .timeline .item::before {
-  content: ""; position: absolute; left: -1.75em; top: .3em;
-  width: .8em; height: .8em; border-radius: 50%;
-  background: var(--md-accent-fg-color); border: 3px solid var(--md-default-bg-color);
-}
-.md-typeset .timeline .when { font-weight: 700; color: var(--md-accent-fg-color); font-size: .7rem; }
-
 /* Diagramas Mermaid em cartão */
 .md-typeset .mermaid {
   border: 1px solid var(--md-default-fg-color--lightest);
