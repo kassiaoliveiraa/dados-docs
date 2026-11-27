@@ -1,6 +1,79 @@
+---
+hide:
+  - toc
+---
+
 # Desenho da arquitetura
 
 A plataforma segue a **arquitetura medalhão** (bronze → silver → gold), com tudo hospedado no **Google Cloud, região São Paulo**.
+
+## Visão geral
+
+<div class="arq" markdown>
+
+<div class="arq-nuvem">Google Cloud · São Paulo (<code>southamerica-east1</code>)</div>
+
+<div class="arq-col" markdown>
+<div class="arq-titulo">Fontes</div>
+<div class="arq-item" markdown="span">:material-scale-balance:{ .i-jade } **Sistema jurídico** <small>Processos, prazos, honorários</small></div>
+<div class="arq-item" markdown="span">:material-cash-multiple:{ .i-jade } **Sistema de cobrança** <small>Devedores, acordos, parcelas</small></div>
+<div class="arq-item" markdown="span">:brands-microsoftexcel:{ .i-excel } **Planilhas** <small>Controles das áreas</small></div>
+<div class="arq-item" markdown="span">:simple-mysql:{ .i-mysql } **MySQL atual** <small>Rotinas existentes</small></div>
+<div class="arq-item" markdown="span">:material-file-pdf-box:{ .i-pdf } **PDF e DOCX** <small>Acordos, cessões</small></div>
+</div>
+
+<div class="arq-col arq-gcp" markdown>
+<div class="arq-titulo">Ingestão</div>
+<div class="arq-item" markdown="span">:simple-python:{ .i-python } **Python** <small>Um módulo por fonte</small></div>
+<div class="arq-item" markdown="span">:simple-docker:{ .i-docker } **Docker na VM** <small>Compute Engine e2-medium</small></div>
+<div class="arq-item" markdown="span">:material-clock-outline:{ .i-jade } **cron + run_pipeline** <small>Ordem, retentativas, log</small></div>
+<div class="arq-item" markdown="span">:material-text-recognition:{ .i-jade } **Tesseract OCR** <small>Documentos, dentro da VM</small></div>
+</div>
+
+<div class="arq-col arq-gcp" markdown>
+<div class="arq-titulo">Arquivo cru</div>
+<div class="arq-item arq-destaque" markdown="span">:simple-googlecloudstorage:{ .i-gcp } **Cloud Storage** <small>Arquivo cru por fonte, entidade e data. Nunca sobrescreve</small></div>
+</div>
+
+<div class="arq-col arq-gcp arq-centro" markdown>
+<div class="arq-titulo">Warehouse</div>
+<div class="arq-item arq-grande" markdown="span">:simple-googlebigquery:{ .i-bq } **BigQuery** <small>Bronze → Silver → Gold por área</small></div>
+<div class="arq-camadas"><span class="c-bronze">Bronze</span><span class="c-silver">Silver</span><span class="c-gold">Gold</span></div>
+<div class="arq-item" markdown="span">:brands-dbt:{ .i-dbt } **dbt Core** <small>Transformação, testes, snapshots, linhagem</small></div>
+</div>
+
+<div class="arq-col arq-centro" markdown>
+<div class="arq-titulo">Consumo</div>
+<div class="arq-item arq-grande" markdown="span">:brands-powerbi:{ .i-pbi } **Power BI** <small>Workspace por área, RLS e OLS</small></div>
+<div class="arq-item" markdown="span">:simple-materialformkdocs:{ .i-mkdocs } **Portal de dados** <small>Cloud Run + login (IAP)</small></div>
+</div>
+
+</div>
+
+<div class="arq-faixas" markdown>
+<div class="arq-faixa" markdown="span">:simple-scikitlearn:{ .i-sklearn } **Score e Machine Learning** <span>pandas e scikit-learn, local e explicável · modelo preditivo só com autorização</span></div>
+<div class="arq-faixa" markdown="span">:material-heart-pulse:{ .i-jade } **Monitoramento e alertas** <span>log de cargas · :simple-elementary:{ .i-mini } Elementary · alerta por e-mail · painel Saúde dos dados</span></div>
+<div class="arq-faixa" markdown="span">:material-shield-lock-outline:{ .i-jade } **Segurança e governança** <span>contas do escritório com MFA · grupos por área · policy tags · Secret Manager · audit logs</span></div>
+<div class="arq-faixa" markdown="span">:simple-github:{ .i-gh } **Código e CI/CD** <span>GitHub · :simple-githubactions:{ .i-mini } Actions com runner na VM · Pull Request obrigatório · gestão no :simple-clickup:{ .i-mini } ClickUp</span></div>
+</div>
+
+<details class="note" markdown>
+<summary>Fluxo detalhado (diagrama técnico)</summary>
+
+```mermaid
+flowchart LR
+    A[Sistema jurídico] & B[Sistema de cobrança] & C[Planilhas] & M[MySQL atual] --> P[Extração por fonte]
+    D[PDFs e DOCX] --> O[OCR local]
+    R[run_pipeline] --> P & O
+    P & O --> GCS[(Cloud Storage)]
+    GCS --> BR[(Bronze)] -->|dbt| SV[(Silver)] -->|dbt + snapshots| GD[(Gold por área)]
+    GD --> SC[Score] --> PBI[Power BI]
+    GD --> PBI
+    R --> LOG[(log_cargas)] --> SAU[Saúde dos dados]
+    R -.falha.-> AL[E-mail]
+```
+
+</details>
 
 ## Princípios
 
@@ -12,51 +85,6 @@ A plataforma segue a **arquitetura medalhão** (bronze → silver → gold), com
 | **Simples de manter** | Cada peça precisa ser fácil de operar por uma equipe pequena |
 | **Segurança na camada de dados** | A regra de acesso vale no BigQuery e no Power BI: exportar um relatório não vaza nada |
 | **Tudo versionado e documentado** | Git, CI/CD, decisões registradas e este portal |
-
-## Visão geral
-
-```mermaid
-flowchart LR
-    subgraph Fontes
-        A[Sistema jurídico]
-        B[Sistema de cobrança]
-        C[Planilhas]
-        M[Banco MySQL atual]
-        D[PDFs e DOCX]
-    end
-    subgraph Ingestão["Ingestão (Python + Docker, VM)"]
-        R[run_pipeline · ordem e retentativas]
-        P[Extração por fonte]
-        O[OCR de documentos]
-    end
-    subgraph GCP["Google Cloud - São Paulo"]
-        GCS[(Cloud Storage<br/>arquivos crus)]
-        BR[(Bronze)]
-        SV[(Silver)]
-        GD[(Gold por área)]
-        SC[Score de pagamento]
-        LOG[(Log de cargas)]
-    end
-    subgraph Consumo
-        PBI[Power BI<br/>workspaces por área]
-        SAU[Painel Saúde dos dados]
-    end
-    A & B & C & M --> P
-    D --> O
-    R --> P
-    R --> O
-    P --> GCS
-    O --> GCS
-    GCS --> BR
-    BR -->|dbt| SV
-    SV -->|dbt + snapshots| GD
-    GD --> SC
-    GD --> PBI
-    SC --> PBI
-    R --> LOG
-    LOG --> SAU
-    R -.falha.-> AL[Alerta por e-mail]
-```
 
 ## Componentes
 

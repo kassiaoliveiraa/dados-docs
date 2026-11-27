@@ -5,6 +5,7 @@ site_description: Documentação da plataforma de dados (conteúdo fictício par
 docs_dir: docs
 theme:
   name: material
+  custom_dir: overrides
   language: pt-BR
   palette:
     - media: "(prefers-color-scheme)"
@@ -55,6 +56,9 @@ markdown_extensions:
   - pymdownx.emoji:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
+      options:
+        custom_icons:
+          - overrides/.icons
   - toc: {permalink: true}
 nav:
   - Começo:
@@ -102,13 +106,9 @@ nav:
           - "006 · Portal com login": decisoes/006-portal-com-login.md
           - "007 · Painel de saúde das cargas": decisoes/007-painel-saude-das-cargas.md
           - "008 · Sem Airflow por enquanto": decisoes/008-sem-airflow.md
-      - Reuniões:
-          - reunioes/index.md
-          - "Kickoff (exemplo)": reunioes/kickoff.md
       - Runbook: runbook.md
       - Glossário: glossario.md
       - Modelos:
           - modelos/index.md
           - Painel: modelos/painel.md
           - Decisão (ADR): modelos/adr.md
-          - Ata de reunião: modelos/ata.md
