@@ -242,3 +242,25 @@ body, input { font-family: var(--p-sans); -webkit-font-smoothing: antialiased; }
 .md-typeset .arq-centro { justify-content: flex-start; }
 .md-typeset .arq-centro > .arq-titulo { margin-bottom: auto; }
 .md-typeset .arq-centro > :last-child { margin-bottom: auto; }
+
+/* ---------- Etapas do fluxo de desenvolvimento ---------- */
+.md-typeset .fluxo { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: .9rem; margin: 1rem 0 1.4rem; }
+.md-typeset .fluxo-passo {
+  position: relative; margin: 0; display: flex; flex-direction: column; align-items: center; text-align: center;
+  background: var(--p-panel); border: 1px solid var(--p-line); border-top: 2px solid var(--p-jade);
+  padding: .7rem .4rem; font-size: .64rem; line-height: 1.3;
+}
+.md-typeset .fluxo-passo .twemoji { height: auto; display: block; line-height: 0; margin-bottom: .35rem; }
+.md-typeset .fluxo-passo .twemoji svg { width: 1.6rem; height: 1.6rem; max-height: none; }
+.md-typeset .fluxo-passo strong { display: block; }
+.md-typeset .fluxo-passo small { display: block; color: var(--p-muted); font-size: .56rem; margin-top: .2rem; }
+.md-typeset .fluxo-passo small code { font-size: .54rem; }
+.md-typeset .fluxo-passo:not(:last-child)::after {
+  content: "→"; position: absolute; right: -.8rem; top: 50%; transform: translateY(-50%);
+  color: var(--p-jade); font-weight: 700;
+}
+.md-typeset .i-actions { color: #2088ff; }
+@media screen and (max-width: 60em) {
+  .md-typeset .fluxo { grid-template-columns: 1fr 1fr; }
+  .md-typeset .fluxo-passo::after { display: none; }
+}

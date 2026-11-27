@@ -88,7 +88,7 @@ nav:
       - fluxos/index.md
       - Rotina diária: fluxos/rotina-diaria.md
       - Documentos PDF/DOCX: fluxos/documentos.md
-      - Mudanças via CI/CD: fluxos/cicd.md
+      - Fluxo de desenvolvimento: fluxos/cicd.md
   - Segurança:
       - Camadas de segurança: seguranca/index.md
       - Matriz de acesso: seguranca/matriz-de-acesso.md
