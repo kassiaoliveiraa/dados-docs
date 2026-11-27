@@ -1,6 +1,6 @@
 # Rotina diária
 
-A rotina roda **todos os dias de madrugada** e termina antes das 7h. Quem coordena tudo é o `run_pipeline.py`, disparado pelo agendador da VM: ele roda cada etapa na ordem, tenta de novo se algo falhar, registra o resultado e avisa por e-mail.
+A rotina roda **todos os dias a partir das 4h** e termina antes das 7h (veja os [horários de cada etapa](../arquitetura/horarios.md)). Quem coordena tudo é o `run_pipeline.py`, disparado pelo agendador da VM: ele roda cada etapa na ordem, tenta de novo se algo falhar, registra o resultado e avisa por e-mail.
 
 ```mermaid
 sequenceDiagram

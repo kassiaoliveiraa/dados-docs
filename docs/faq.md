@@ -13,7 +13,7 @@
     Por segurança e por exigência da LGPD. Só perfis autorizados veem o dado completo.
 
 ??? question "Um número do painel não bate com o sistema. O que faço?"
-    Anote o painel, o filtro usado e o número esperado, e envie para a Equipe de Dados. Todo número tem origem rastreável (veja [Camadas de dados](arquitetura/camadas.md)).
+    Anote o painel, o filtro usado e o número esperado, e envie para a Equipe de Dados. Todo número tem origem rastreável (cada painel lista as tabelas que consulta, e cada tabela mostra de onde vem; veja [Tabelas](arquitetura/tabelas/index.md)).
 
 ??? question "Posso exportar os dados do painel para Excel?"
     Somente se o seu perfil permitir. A exportação respeita as mesmas regras de acesso do painel.

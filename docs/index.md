@@ -34,9 +34,9 @@ Tudo sobre a plataforma de dados do **Escritório Exemplo**: o que cada painel m
 
     O que fazer em cada situação
 
--   :material-book-open-variant:{ .card-icon } **[Glossário](glossario.md)**
+-   :material-table-large:{ .card-icon } **[Quais dados existem?](arquitetura/tabelas/index.md)**
 
-    Termos usados no portal
+    Fontes, tabelas e horários de carga
 
 </div>
 

@@ -2,13 +2,16 @@
 
 | Campo | Descrição |
 |---|---|
-| **Objetivo** | Saber se as cargas rodaram, se os testes passaram e se os painéis estão atualizados |
+| **Nome no Power BI** | `Gestão · Saúde dos dados` (workspace Gestão) |
+| **Para que serve** | Saber se as cargas rodaram, se os testes passaram e se os painéis estão atualizados |
 | **Área** | Gestão |
-| **Quem vê** | `grp-dados-admin` (visão detalhada), `grp-diretoria` (semáforo) |
-| **Fontes** | `gold_gestao.log_cargas` e resultados dos testes do dbt (Elementary) |
-| **Atualização** | A cada execução da rotina |
+| **Grupos com acesso** | `grp-dados-admin` (visão detalhada), `grp-diretoria` (semáforo) |
+| **Tabelas consultadas** | [`log_cargas`](../arquitetura/tabelas/gold-gestao.md#log_cargas) (dataset `gold_gestao`) e resultados dos testes do dbt (dataset `elementary`) |
+| **Atualização** | A cada execução da rotina ([horários de carga](../arquitetura/horarios.md)) |
+| **Responsável técnico** | Equipe de Dados |
+| **Responsável de negócio** | Diretoria |
 
-## Páginas do painel
+## Páginas
 
 | Página | O que mostra | Quem vê |
 |---|---|---|
@@ -25,6 +28,3 @@
 | Taxa de sucesso | Execuções com sucesso ÷ execuções |
 | Atraso | Agora − horário da última carga com sucesso |
 | Duração média | Média de (fim − início) por fonte |
-
-!!! note "Atualizado em"
-    Todos os painéis do portal mostram um **"Atualizado em"**. Se a data estiver velha, este painel mostra em que etapa a carga parou.

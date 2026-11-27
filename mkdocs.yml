@@ -60,9 +60,24 @@ nav:
   - Começo:
       - Início: index.md
       - Dúvidas frequentes: faq.md
+  - Painéis e relatórios:
+      - Catálogo: paineis/index.md
+      - Carteira de Recuperação: paineis/carteira-recuperacao.md
+      - Score de recuperação: paineis/score.md
+      - Custos da plataforma: paineis/custos-plataforma.md
+      - Acessos e usuários: paineis/acessos.md
+      - Saúde dos dados: paineis/saude-dos-dados.md
   - Arquitetura:
-      - Visão geral: arquitetura/index.md
-      - Camadas de dados: arquitetura/camadas.md
+      - Desenho da arquitetura: arquitetura/index.md
+      - Horários de carga: arquitetura/horarios.md
+      - Fontes: arquitetura/fontes.md
+      - Tabelas:
+          - arquitetura/tabelas/index.md
+          - Bronze: arquitetura/tabelas/bronze.md
+          - Silver: arquitetura/tabelas/silver.md
+          - Gold · Recuperação: arquitetura/tabelas/gold-recuperacao.md
+          - Gold · Gestão: arquitetura/tabelas/gold-gestao.md
+          - Snapshots: arquitetura/tabelas/snapshots.md
       - Infraestrutura e custos: arquitetura/infraestrutura.md
       - Continuidade (se cair): arquitetura/continuidade.md
   - Fluxos:
@@ -70,13 +85,6 @@ nav:
       - Rotina diária: fluxos/rotina-diaria.md
       - Documentos PDF/DOCX: fluxos/documentos.md
       - Mudanças via CI/CD: fluxos/cicd.md
-  - Painéis:
-      - Catálogo de painéis: paineis/index.md
-      - Custos da plataforma: paineis/custos-plataforma.md
-      - Acessos e usuários: paineis/acessos.md
-      - Saúde dos dados: paineis/saude-dos-dados.md
-      - Carteira de Recuperação: paineis/carteira-recuperacao.md
-      - Score de recuperação: paineis/score.md
   - Segurança:
       - Camadas de segurança: seguranca/index.md
       - Matriz de acesso: seguranca/matriz-de-acesso.md

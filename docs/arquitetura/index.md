@@ -1,4 +1,4 @@
-# Arquitetura
+# Desenho da arquitetura
 
 A plataforma segue a **arquitetura medalhão** (bronze → silver → gold), com tudo hospedado no **Google Cloud, região São Paulo**.
 
@@ -78,4 +78,4 @@ flowchart LR
 | Segredos | Secret Manager | Senhas fora do código; `.env` só local |
 | Gestão | ClickUp | Tarefas e acompanhamento com a diretoria |
 
-Detalhes em [Camadas de dados](camadas.md), [Infraestrutura e custos](infraestrutura.md) e [Continuidade](continuidade.md).
+Veja também: [Horários de carga](horarios.md) · [Fontes](fontes.md) · [Tabelas](tabelas/index.md) · [Infraestrutura e custos](infraestrutura.md) · [Continuidade](continuidade.md).

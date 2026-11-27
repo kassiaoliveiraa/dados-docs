@@ -5,19 +5,27 @@
 
 | Campo | Descrição |
 |---|---|
-| **Objetivo** | Que decisão este painel apoia |
+| **Nome no Power BI** | Nome exato e workspace |
+| **Para que serve** | Que decisão este painel apoia |
 | **Área** | |
-| **Quem vê** | Grupos com acesso |
-| **Fontes** | Tabelas gold usadas |
-| **Atualização** | Frequência e horário |
+| **Grupos com acesso** | `grp-...` (e o que cada um vê) |
+| **Tabelas consultadas** | Tabelas gold usadas, com link para a página da tabela |
+| **Atualização** | Frequência, com link para os horários de carga |
 | **Responsável técnico** | |
 | **Responsável de negócio** | |
 
-## Páginas do painel
+## Páginas
 | Página | O que mostra |
 |---|---|
 
 ## Medidas principais
 | Medida | Fórmula |
 |---|---|
+
+## Regras de acesso
+| Grupo | O que vê |
+|---|---|
+
+## De onde vêm os dados
+(diagrama: fonte → bronze → silver → gold → painel)
 ```

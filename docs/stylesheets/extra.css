@@ -167,3 +167,6 @@ body, input { font-family: var(--p-sans); -webkit-font-smoothing: antialiased; }
 .md-footer-meta { border-top: 1px solid rgba(255,255,255,.08); }
 .md-copyright, .md-copyright__highlight, .md-footer-meta a { color: rgba(255,255,255,.55) !important; }
 [data-md-color-scheme="slate"] .md-typeset .hero { background: var(--p-panel); }
+/* Nomes de tabelas e colunas não quebram no meio */
+.md-typeset td code, .md-typeset th code { word-break: normal; overflow-wrap: normal; white-space: nowrap; }
+.md-typeset__scrollwrap { overflow-x: auto; }
