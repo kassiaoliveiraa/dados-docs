@@ -11,15 +11,17 @@ theme:
       toggle: {icon: material/brightness-auto, name: Modo claro}
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: indigo
-      accent: indigo
+      primary: custom
+      accent: custom
       toggle: {icon: material/weather-night, name: Modo escuro}
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: indigo
-      accent: indigo
+      primary: custom
+      accent: custom
       toggle: {icon: material/brightness-auto, name: Seguir o sistema}
   features:
+    - navigation.tabs
+    - navigation.tabs.sticky
     - navigation.sections
     - navigation.expand
     - navigation.footer
@@ -27,9 +29,11 @@ theme:
     - search.suggest
     - search.highlight
     - content.code.copy
+  font: false
   icon:
     logo: material/database
 extra_css:
+  - https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap
   - stylesheets/extra.css
 plugins:
   - search:

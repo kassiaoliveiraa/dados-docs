@@ -14,7 +14,7 @@ A regra de acesso fica **nos dados**, não só no painel: mesmo exportando um re
 
 `grp-diretoria` · `grp-recuperacao-gestor` · `grp-recuperacao` · `grp-civel` · `grp-controladoria` · `grp-financeiro` · `grp-dados-admin`
 
-!!! note
+!!! note "Nota"
     Os grupos serão criados a partir do levantamento com o RH e validados pela diretoria.
 
 Veja também: [Matriz de acesso](matriz-de-acesso.md) · [Papéis administrativos](papeis.md) · [Como pedir acesso](como-pedir-acesso.md) · [LGPD](lgpd.md).

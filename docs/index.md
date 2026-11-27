@@ -1,39 +1,42 @@
 ---
 hide:
+  - navigation
   - toc
 ---
 
-# Portal de Dados
+<div class="hero" markdown>
+
+# Portal de *Dados*
 
 Tudo sobre a plataforma de dados do **Escritório Exemplo**: o que cada painel mostra, de onde vêm os números, quem vê o quê e como pedir ajuda.
 
-!!! note
-    As informações abaixo refletem o desenho proposto e serão atualizadas conforme o projeto evolui.
-
-!!! warning "Conteúdo fictício"
-    Este portal é um **modelo de teste**. Nomes, números e áreas são exemplos e não representam nenhum escritório real.
+</div>
 
 <div class="grid cards" markdown>
 
--   :material-help-circle: **[Tenho uma dúvida](faq.md)**
+-   :material-help-circle-outline:{ .card-icon } **[Tenho uma dúvida](faq.md)**
 
-    Veja as respostas mais comuns
+    Respostas para as perguntas mais comuns
 
--   :material-chart-box: **[O que esse painel mostra?](paineis/index.md)**
+-   :material-chart-box-outline:{ .card-icon } **[O que esse painel mostra?](paineis/index.md)**
 
-    Catálogo de painéis
+    Catálogo de painéis por área
 
--   :material-lock: **[Preciso de acesso](seguranca/como-pedir-acesso.md)**
+-   :material-shield-lock-outline:{ .card-icon } **[Preciso de acesso](seguranca/como-pedir-acesso.md)**
 
-    Passo a passo
+    Passo a passo para pedir
 
--   :material-compass: **[Como tudo funciona?](arquitetura/index.md)**
+-   :material-sitemap-outline:{ .card-icon } **[Como tudo funciona?](arquitetura/index.md)**
 
-    Arquitetura e fluxos
+    Arquitetura e fluxos de dados
 
--   :material-alarm-light: **[Algo deu errado](runbook.md)**
+-   :material-alert-circle-outline:{ .card-icon } **[Algo deu errado](runbook.md)**
 
-    Runbook
+    O que fazer em cada situação
+
+-   :material-book-open-variant:{ .card-icon } **[Glossário](glossario.md)**
+
+    Termos usados no portal
 
 </div>
 
@@ -67,3 +70,6 @@ flowchart LR
 | Aprovação de acessos e prioridades | Diretoria |
 | Entrada e saída de colaboradores | RH |
 | Problema urgente (painel desatualizado) | Equipe de Dados, com o assunto **URGENTE** |
+
+!!! note "Sobre este portal"
+    As informações refletem o desenho proposto e serão atualizadas conforme o projeto evolui. **Conteúdo fictício**, usado como modelo de teste.
