@@ -4,7 +4,7 @@ O que fazer quando algo dá errado.
 
 ## Painel desatualizado
 
-1. Verifique o alerta recebido (e-mail ou Telegram) para saber em que etapa falhou.
+1. Verifique o alerta recebido por e-mail e o painel [Saúde dos dados](paineis/saude-dos-dados.md) para saber em que etapa falhou.
 2. Confira os logs da ingestão na VM: `docker logs ingestao`.
 3. Se a falha foi na fonte (sistema fora do ar), aguarde e rode de novo: `make ingestao`.
 4. Se a falha foi em um teste do dbt, veja qual teste falhou: `dbt test --select <modelo>`.

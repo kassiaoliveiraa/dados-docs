@@ -9,5 +9,8 @@ Registro das principais decisões, com o contexto e as alternativas consideradas
 | [003](003-repositorios-separados.md) | Repositórios separados para código e documentação | <span class="tag ok">Aceita</span> |
 | [004](004-documentos-local.md) | Processamento de documentos local | <span class="tag ok">Aceita</span> |
 | [005](005-score-em-niveis.md) | Score em níveis, com autorização prévia | <span class="tag warn">Proposta</span> |
+| [006](006-portal-com-login.md) | Portal de documentação com login (Cloud Run + IAP) | <span class="tag warn">Proposta</span> |
+| [007](007-painel-saude-das-cargas.md) | Painel de saúde das cargas | <span class="tag warn">Proposta</span> |
+| [008](008-sem-airflow.md) | Sem Airflow por enquanto (cron + `run_pipeline.py`) | <span class="tag warn">Proposta</span> |
 
 Nova decisão? Use o [modelo de ADR](../modelos/adr.md).

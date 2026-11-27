@@ -5,14 +5,14 @@ Toda mudança no código passa por revisão e testes automáticos antes de chega
 ```mermaid
 flowchart LR
     A[Nova branch] --> B[Pull Request]
-    B --> C[CI: lint + testes + dbt compile em DEV]
+    B --> C[CI: ruff + pytest + dbt compile/test em DEV]
     C -->|aprovado| D[Merge na main]
-    D --> E[CD: dbt build em PRODUÇÃO + atualiza jobs]
+    D --> E[CD: dbt build em PRODUÇÃO + atualiza a VM]
 ```
 
 | Peça | Como |
 |---|---|
-| Repositórios | `dados-plataforma` (código) e `dados-docs` (este portal), na organização do escritório |
+| Repositórios | `dados-plataforma` (código, público técnico) e `dados-docs` (este portal, todo o escritório com login), na organização do escritório |
 | Autenticação no GCP | Workload Identity Federation, sem chaves guardadas |
 | Execução | Runner self-hosted na VM em São Paulo, para nenhum dado sair do Brasil |
 | Ambientes | Datasets `dev_*` e `prod_*` separados |

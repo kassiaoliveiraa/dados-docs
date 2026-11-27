@@ -16,3 +16,6 @@
 | **Sistema de cobrança** | Sistema de gestão de devedores, acordos e parcelas |
 | **RPO / RTO** | Quanto dado pode ser perdido / quanto tempo o sistema pode ficar fora |
 | **Pseudonimização** | Troca do CPF por um código, para que não se identifique a pessoa diretamente |
+| **Log de cargas** | Registro de cada execução da rotina: fonte, horário, status e linhas |
+| **Elementary** | Ferramenta gratuita que coleta os resultados dos testes do dbt |
+| **IAP** | Identity-Aware Proxy: porta de entrada do Google Cloud que exige login com a conta do escritório |

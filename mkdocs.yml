@@ -74,6 +74,7 @@ nav:
       - Catálogo de painéis: paineis/index.md
       - Custos da plataforma: paineis/custos-plataforma.md
       - Acessos e usuários: paineis/acessos.md
+      - Saúde dos dados: paineis/saude-dos-dados.md
       - Carteira de Recuperação: paineis/carteira-recuperacao.md
       - Score de recuperação: paineis/score.md
   - Segurança:
@@ -90,6 +91,9 @@ nav:
           - "003 · Repositórios separados": decisoes/003-repositorios-separados.md
           - "004 · Documentos processados localmente": decisoes/004-documentos-local.md
           - "005 · Score em níveis": decisoes/005-score-em-niveis.md
+          - "006 · Portal com login": decisoes/006-portal-com-login.md
+          - "007 · Painel de saúde das cargas": decisoes/007-painel-saude-das-cargas.md
+          - "008 · Sem Airflow por enquanto": decisoes/008-sem-airflow.md
       - Reuniões:
           - reunioes/index.md
           - "Kickoff (exemplo)": reunioes/kickoff.md

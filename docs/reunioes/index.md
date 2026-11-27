@@ -21,7 +21,9 @@ Registro das decisões e pendências de cada reunião. **Sem dados sensíveis**:
 - Como os dados saem dos sistemas jurídico e de cobrança (API, exportação, banco)?
 - Onde estão hoje os PDFs e DOCX? Qual o volume?
 - Quanto histórico de acordos e pagamentos existe?
-- Qual a região do tenant do Power BI? Usam Google Workspace ou Microsoft 365?
+- Usam Google Workspace ou Microsoft 365? Isso define o login do portal e dos grupos. Qual a região do tenant do Power BI?
+- Quem tem licença Power BI Pro hoje?
+- Haverá conta no domínio do escritório para a Equipe de Dados?
 - Existe responsável pela LGPD (DPO)?
 - Reuniões podem ser gravadas ou transcritas?
 

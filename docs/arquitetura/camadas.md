@@ -4,7 +4,9 @@
 |---|---|---|
 | **Bronze** | O dado **exatamente como veio** da fonte, com data e hora da carga | Nunca é alterado. Permite reprocessar tudo |
 | **Silver** | Dado limpo: tipos corretos, sem duplicatas, nomes padronizados, CPF pseudonimizado | Testes de qualidade em toda carga |
-| **Gold** | Tabelas prontas para os painéis (fatos e dimensões) e o histórico | Uma área de dados por área do escritório |
+| **Gold** | Tabelas prontas para os painéis (fatos e dimensões) e o histórico | Um dataset por área: `gold_recuperacao`, `gold_civel`, `gold_controladoria`, `gold_financeiro`, `gold_gestao` |
+
+Os ambientes de desenvolvimento e produção são separados pelos prefixos `dev_` e `prod_` nos datasets.
 
 ## Modelo da camada gold (Recuperação de Crédito)
 
@@ -29,6 +31,15 @@ erDiagram
 | `dim_devedor` | Dimensão | Devedor com identificação pseudonimizada |
 | `dim_cliente`, `dim_carteira` | Dimensão | Cliente do escritório e carteira cedida |
 | `dim_advogado`, `dim_area`, `dim_tempo` | Dimensão | Responsável, área e calendário |
+| `snap_acordos`, `snap_processos` | Snapshot (SCD2) | Histórico de mudanças de status |
+
+## Gold de gestão
+
+| Tabela | Fonte | Usada em |
+|---|---|---|
+| `custos_diarios` | Exportação de faturamento do Google Cloud | [Custos da plataforma](../paineis/custos-plataforma.md) |
+| `acessos` | Lista do RH + inventário de ativos do GCP + usuários do Power BI | [Acessos e usuários](../paineis/acessos.md) |
+| `log_cargas` | Escrita pela rotina de ingestão e pelo dbt | [Saúde dos dados](../paineis/saude-dos-dados.md) |
 
 ## Histórico
 

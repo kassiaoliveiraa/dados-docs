@@ -3,6 +3,9 @@
 ??? question "O painel está com dados de ontem. É normal?"
     Sim. Os dados são atualizados **uma vez por dia, até as 7h**. Se às 9h o painel ainda mostrar a data de dois dias atrás, avise a Equipe de Dados. Veja o [Runbook](runbook.md).
 
+??? question "Como sei se os dados do painel estão atualizados?"
+    Todo painel mostra um **"Atualizado em"**. A diretoria também vê o semáforo do painel [Saúde dos dados](paineis/saude-dos-dados.md).
+
 ??? question "Não consigo ver um painel que meu colega vê."
     Cada área vê apenas os painéis e os dados da sua função. Confira a [Matriz de acesso](seguranca/matriz-de-acesso.md) e, se precisar, [peça acesso](seguranca/como-pedir-acesso.md).
 
@@ -14,6 +17,9 @@
 
 ??? question "Posso exportar os dados do painel para Excel?"
     Somente se o seu perfil permitir. A exportação respeita as mesmas regras de acesso do painel.
+
+??? question "Como entro neste portal?"
+    Com a sua conta do escritório. O acesso é liberado por grupo; se não conseguir entrar, [peça acesso](seguranca/como-pedir-acesso.md).
 
 ??? question "Onde ficam os dados? Saem do Brasil?"
     Não. Todo o armazenamento e processamento acontece na região **São Paulo** do Google Cloud. Veja a decisão [001](decisoes/001-bigquery-sao-paulo.md) e [Continuidade](arquitetura/continuidade.md).
