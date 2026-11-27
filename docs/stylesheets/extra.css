@@ -1,0 +1,69 @@
+/* Identidade visual do Portal de Dados (referência: protótipo HTML aprovado) */
+:root {
+  --md-primary-fg-color: #3f51b5;
+  --md-primary-fg-color--light: #e8ebf8;
+  --md-accent-fg-color: #3f51b5;
+  --portal-soft: #e8ebf8;
+  --portal-ok: #1e8e5a;
+  --portal-warn: #b26a00;
+  --portal-warn-soft: #fff4e0;
+}
+[data-md-color-scheme="slate"] {
+  --md-accent-fg-color: #8c9eff;
+  --md-typeset-a-color: #8c9eff;
+  --portal-soft: #232a45;
+  --portal-ok: #4cc38a;
+  --portal-warn: #ffb74d;
+  --portal-warn-soft: #2e2414;
+}
+
+/* Grupos do menu lateral em caixa alta, como no protótipo */
+.md-nav--primary > .md-nav__list > .md-nav__item--section > .md-nav__link {
+  font-size: .62rem;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  color: var(--md-default-fg-color--light);
+}
+.md-nav__link--active { font-weight: 600; }
+
+/* Tabelas ocupando a largura toda, cabeçalho suave */
+.md-typeset__scrollwrap, .md-typeset__table { display: block; width: 100%; }
+.md-typeset__table table:not([class]) { display: table; width: 100%; }
+.md-typeset table:not([class]) th { background: var(--portal-soft); }
+
+/* Cards de atalho da página inicial */
+.md-typeset .grid.cards > ul > li {
+  border-radius: 10px;
+  transition: transform .1s, border-color .1s;
+}
+.md-typeset .grid.cards > ul > li:hover {
+  transform: translateY(-2px);
+  border-color: var(--md-accent-fg-color);
+}
+
+/* Etiquetas de status */
+.md-typeset .tag {
+  display: inline-block; font-size: .7rem; padding: 0 .55em; border-radius: 999px;
+  background: var(--portal-soft); color: var(--md-accent-fg-color); font-weight: 600; white-space: nowrap;
+}
+.md-typeset .tag.ok { background: rgba(30,142,90,.15); color: var(--portal-ok); }
+.md-typeset .tag.warn { background: var(--portal-warn-soft); color: var(--portal-warn); }
+
+/* Linha do tempo do roadmap */
+.md-typeset .timeline {
+  border-left: 3px solid var(--md-accent-fg-color);
+  margin: 1em 0 1em .5em; padding-left: 1.2em;
+}
+.md-typeset .timeline .item { position: relative; margin-bottom: 1em; }
+.md-typeset .timeline .item::before {
+  content: ""; position: absolute; left: -1.75em; top: .3em;
+  width: .8em; height: .8em; border-radius: 50%;
+  background: var(--md-accent-fg-color); border: 3px solid var(--md-default-bg-color);
+}
+.md-typeset .timeline .when { font-weight: 700; color: var(--md-accent-fg-color); font-size: .7rem; }
+
+/* Diagramas Mermaid em cartão */
+.md-typeset .mermaid {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 10px; padding: .6em; text-align: center;
+}

@@ -1,0 +1,99 @@
+site_name: Portal de Dados
+site_author: Equipe de Dados · Escritório Exemplo
+copyright: Portal de Dados · Escritório Exemplo · Versão preliminar (planejamento), conteúdo fictício para teste
+site_description: Documentação da plataforma de dados (conteúdo fictício para teste)
+docs_dir: docs
+theme:
+  name: material
+  language: pt-BR
+  palette:
+    - media: "(prefers-color-scheme)"
+      toggle: {icon: material/brightness-auto, name: Modo claro}
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle: {icon: material/weather-night, name: Modo escuro}
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle: {icon: material/brightness-auto, name: Seguir o sistema}
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.footer
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  icon:
+    logo: material/database
+extra_css:
+  - stylesheets/extra.css
+plugins:
+  - search:
+      lang: pt
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed: {alternate_style: true}
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - tables
+  - attr_list
+  - md_in_html
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - toc: {permalink: true}
+nav:
+  - Começo:
+      - Início: index.md
+      - Dúvidas frequentes: faq.md
+      - Roadmap 12 meses: roadmap.md
+  - Arquitetura:
+      - Visão geral: arquitetura/index.md
+      - Camadas de dados: arquitetura/camadas.md
+      - Infraestrutura e custos: arquitetura/infraestrutura.md
+      - Continuidade (se cair): arquitetura/continuidade.md
+  - Fluxos:
+      - fluxos/index.md
+      - Rotina diária: fluxos/rotina-diaria.md
+      - Documentos PDF/DOCX: fluxos/documentos.md
+      - Mudanças via CI/CD: fluxos/cicd.md
+  - Painéis:
+      - Catálogo de painéis: paineis/index.md
+      - Custos da plataforma: paineis/custos-plataforma.md
+      - Acessos e usuários: paineis/acessos.md
+      - Carteira de Recuperação: paineis/carteira-recuperacao.md
+      - Score de recuperação: paineis/score.md
+  - Segurança:
+      - Camadas de segurança: seguranca/index.md
+      - Matriz de acesso: seguranca/matriz-de-acesso.md
+      - Papéis administrativos: seguranca/papeis.md
+      - Como pedir acesso: seguranca/como-pedir-acesso.md
+      - LGPD e boas práticas: seguranca/lgpd.md
+  - Registro:
+      - Decisões técnicas:
+          - decisoes/index.md
+          - "001 · BigQuery em São Paulo": decisoes/001-bigquery-sao-paulo.md
+          - "002 · Python em vez de NiFi": decisoes/002-python-em-vez-de-nifi.md
+          - "003 · Repositórios separados": decisoes/003-repositorios-separados.md
+          - "004 · Documentos processados localmente": decisoes/004-documentos-local.md
+          - "005 · Score em níveis": decisoes/005-score-em-niveis.md
+      - Reuniões:
+          - reunioes/index.md
+          - "Kickoff (exemplo)": reunioes/2026-12-kickoff.md
+      - Runbook: runbook.md
+      - Glossário: glossario.md
+      - Modelos:
+          - modelos/index.md
+          - Painel: modelos/painel.md
+          - Decisão (ADR): modelos/adr.md
+          - Ata de reunião: modelos/ata.md

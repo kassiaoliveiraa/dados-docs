@@ -1,0 +1,13 @@
+# Decisões técnicas (ADR)
+
+Registro das principais decisões, com o contexto e as alternativas consideradas.
+
+| Nº | Decisão | Status |
+|---|---|---|
+| [001](001-bigquery-sao-paulo.md) | BigQuery na região São Paulo | <span class="tag ok">Aceita</span> |
+| [002](002-python-em-vez-de-nifi.md) | Python para ingestão, em vez de Apache NiFi | <span class="tag ok">Aceita</span> |
+| [003](003-repositorios-separados.md) | Repositórios separados para código e documentação | <span class="tag ok">Aceita</span> |
+| [004](004-documentos-local.md) | Processamento de documentos local | <span class="tag ok">Aceita</span> |
+| [005](005-score-em-niveis.md) | Score em níveis, com autorização prévia | <span class="tag warn">Proposta</span> |
+
+Nova decisão? Use o [modelo de ADR](../modelos/adr.md).
